@@ -1,0 +1,67 @@
+{
+  "name": "Personal XFCE",
+  "theme": "xfce",
+  "apps": [
+    {
+      "name": "VS Code",
+      "cmd": "code",
+      "icon_name": "vscode",
+      "icon": "⚡"
+    },
+    {
+      "name": "SQLite",
+      "cmd": "sqlitebrowser",
+      "icon_name": "sqlitebrowser",
+      "icon": "🗄️"
+    },
+    {
+      "name": "Terminal",
+      "cmd": "xfce4-terminal",
+      "icon_name": "utilities-terminal",
+      "icon": "💻"
+    },
+    {
+      "name": "Spotify",
+      "cmd": "spotify",
+      "icon_name": "spotify-client",
+      "icon": "🎵"
+    },
+    {
+      "name": "Discord",
+      "cmd": "discord",
+      "icon_name": "discord",
+      "icon": "🎮"
+    },
+    {
+      "name": "Telegram",
+      "cmd": "telegram-desktop",
+      "icon_name": "telegram",
+      "icon": "✈️"
+    },
+    {
+      "name": "Sublime Text",
+      "cmd": "subl",
+      "icon_name": "sublime-text",
+      "icon": "📝"
+    },
+    {
+      "name": "Obsidian",
+      "cmd": "obsidian",
+      "icon_name": "obsidian",
+      "icon": "💎"
+    },
+    {
+      "name": "Brave",
+      "cmd": "brave-browser",
+      "icon_name": "brave-browser",
+      "icon": "🦁"
+    }
+  ],
+  "applets": [
+    "network",
+    "bluetooth",
+    "battery",
+    "notes",
+    "clock_calendar"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Community Full",
+  "theme": "default",
+  "apps": [
+    { "name": "Arquivos", "cmd": "xdg-open ~", "icon": "📁" },
+    { "name": "Terminal", "cmd": "x-terminal-emulator", "icon": "💻" },
+    { "name": "Navegador", "cmd": "x-www-browser", "icon": "🌐" }
+  ],
+  "applets": [
+    "network",
+    "sound",
+    "battery",
+    "clipboard",
+    "clock_calendar",
+    "notifications"
+  ]
+}
