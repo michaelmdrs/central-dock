@@ -3,6 +3,12 @@
   "theme": "xfce",
   "apps": [
     {
+      "name": "Arquivos",
+      "cmd": "thunar",
+      "icon_name": "system-file-manager",
+      "icon": "📁",
+    },
+    {
       "name": "VS Code",
       "cmd": "code",
       "icon_name": "vscode",
