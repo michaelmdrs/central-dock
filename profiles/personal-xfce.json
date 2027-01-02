@@ -6,7 +6,7 @@
       "name": "Arquivos",
       "cmd": "thunar",
       "icon_name": "system-file-manager",
-      "icon": "📁",
+      "icon": "📁"
     },
     {
       "name": "VS Code",
@@ -40,7 +40,7 @@
     },
     {
       "name": "Telegram",
-      "cmd": "telegram-desktop",
+      "cmd": "/home/groot/Telegram/Telegram",
       "icon_name": "telegram",
       "icon": "✈️"
     },
